@@ -1,0 +1,68 @@
+* { box-sizing:border-box }
+:root { color-scheme:dark; font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif; color:#f2f3fb; background:#101117; --muted:#a0a4b9; --line:#30313f; --card:#1a1b25 }
+body,h1,h2,p { margin:0 }
+.wrap { width:min(1160px,90%); margin:auto }
+.bar { display:flex; align-items:center; gap:14px }
+header { background:#15161e; border-bottom:1px solid var(--line) }
+header .bar { height:74px }
+.brand { display:flex; align-items:center; gap:10px; font-size:22px; font-weight:750; letter-spacing:-.8px }
+.brand i { width:32px; height:32px; border-radius:9px; background:linear-gradient(130deg,#ac91ff,#6044ed); display:grid; place-items:center }
+.brand i:before { content:""; border-left:10px solid white; border-top:7px solid transparent; border-bottom:7px solid transparent; margin-left:3px }
+.sub { padding-left:16px; border-left:1px solid #414252 }
+.sub,.sort,small,time,p,.meta { color:var(--muted); font-size:14px }
+button,input,textarea,select { font:inherit; color:inherit }
+button { background:none; border:0; cursor:pointer; color:#c3c6d8; padding:5px; font-size:14px }
+button:hover:not(:disabled) { color:#b19aff }
+button:disabled { opacity:.56; cursor:not-allowed }
+.health-link,.heading .primary,.sort,.stage,dialog .bar>button:last-child { margin-left:auto }
+.heading { margin:46px 0 26px }
+h1 { font-size:29px; letter-spacing:-1px }
+.count { background:#252637; color:#c5bbff; border-radius:8px; padding:1px 10px }
+.el-button.primary { background:#7054e4; border:1px solid #937bff; border-radius:9px; height:41px; padding:0 18px; font-weight:600 }
+.el-button.primary:hover { background:#8165f6; color:white }
+.tools { margin-bottom:24px }
+.search,select,form input,textarea { background:#1a1b24; border:1px solid #343543; border-radius:9px; padding:0 14px; font-size:14px; height:42px }
+.search { width:min(355px,55%); display:flex; gap:10px; align-items:center; color:var(--muted) }
+.search input { border:none; background:none; outline:none; min-width:0; flex:1; color:white }
+.search:focus-within,form input:focus,textarea:focus { outline:1px solid #967aff }
+select { min-width:125px }
+.empty { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; border:1px dashed #393948; border-radius:18px; min-height:420px; padding:28px; background:radial-gradient(ellipse at 50% 40%,#24213b,transparent 60%),#16171f }
+h2 { font-size:20px; overflow-wrap:anywhere }
+.empty h2 { margin:16px 0 6px }
+.empty p { margin-bottom:24px }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr)); gap:20px }
+article,dialog { background:var(--card); border:1px solid var(--line); border-radius:15px; padding:22px; min-width:0 }
+article { background:linear-gradient(130deg,#242139,transparent 47%),var(--card) }
+article:hover { border-color:#615584 }
+small { font:12px monospace; letter-spacing:1px; color:#b5ace3 }
+.stage { background:#303142; color:#d1d3de; border-radius:20px; padding:3px 11px; font-size:12px }
+.completed,.ok { color:#65dfb5 }
+.script,.storyboard { color:#c4a6ff; background:#392b53 }
+.name { display:block; padding:0; font:inherit; text-align:left; color:white; max-width:100%; overflow:hidden; white-space:nowrap; text-overflow:ellipsis }
+article h2 { margin:18px 0 6px }
+.summary { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; height:45px; overflow:hidden; overflow-wrap:anywhere; margin-bottom:18px }
+time { font-size:12px }
+footer { border-top:1px solid var(--line); padding-top:14px; margin-top:18px; justify-content:flex-end }
+.workspace-link { margin-right:auto; font-size:14px; color:#b9a6ff; text-decoration:none }
+.workspace-link:hover { text-decoration:underline }
+.danger { color:#ff989e }
+nav { justify-content:center; margin:26px 0 }
+main { padding-bottom:50px }
+dialog { width:min(450px,92vw); color:inherit; overflow-wrap:anywhere; padding:26px; box-shadow:0 20px 80px #0006 }
+dialog::backdrop { background:#050611ad; backdrop-filter:blur(4px) }
+dialog .bar>button:last-child:not(.el-button) { font-size:23px }
+dialog footer.bar>button:last-child { margin-left:0 }
+dialog p,form label,.health section div { display:block; margin:18px 0 }
+form input,textarea { display:block; width:100%; margin-top:8px; background:#11121b }
+textarea { resize:vertical; height:120px; padding:12px }
+.detail { white-space:pre-wrap }
+.health strong { float:right }
+.toast { position:fixed; top:18px; left:50%; transform:translateX(-50%); background:#253b37; padding:9px 18px; border-radius:9px; color:#80efc6 }
+@media(max-width:600px) {
+  .sort,.sub { display:none }
+  .tools,.heading { gap:8px }
+  .search { flex:1; min-width:0 }
+  .heading { margin-top:28px }
+  h1 { font-size:23px }
+  .el-button.primary { padding:0 11px }
+}
